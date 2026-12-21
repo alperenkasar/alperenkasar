@@ -16,13 +16,30 @@ I am focused on building reliable, maintainable and efficient software through s
 
 ## 02 — Technical Focus
 
-| Area | Technologies & Concepts |
-|---|---|
-| Programming Languages | C#, C++, Python |
-| Frameworks & Engines | .NET, Unity |
-| Software Engineering | OOP, Clean Code, Design Patterns |
-| Computer Science | Data Structures & Algorithms |
-| Development Tools | Git, GitHub, SQL |
+
+
+**Programming Languages**
+
+![C#](https://img.shields.io/badge/C%23-21262D?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C++-21262D?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=white)
+
+**Frameworks & Engines**
+
+![.NET](https://img.shields.io/badge/.NET-21262D?style=for-the-badge&logo=dotnet&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-21262D?style=for-the-badge&logo=unity&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-21262D?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-21262D?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-21262D?style=for-the-badge)
+
+**Engineering Principles**
+
+Object-Oriented Programming · Clean Code · Design Patterns · Data Structures & Algorithms
+
 
 ## 03 — Problem Solving
 
