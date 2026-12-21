@@ -83,20 +83,9 @@ A data-driven platform designed to track habits, monitor progress and provide pe
 
 ---
 
-## 05 — GitHub Activity
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alperenkasar&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alperenkasar&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-</p>
 
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=alperenkasar&theme=github-dark&hide_border=true&area=true" alt="GitHub Contribution Activity" />
-</p>
-
----
-
-## 06 — Connect
+## 05 — Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alperenkasar)
 
